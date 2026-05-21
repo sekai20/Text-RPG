@@ -1,0 +1,18 @@
+﻿  Archer.cpp
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Archer.cpp(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Player.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+  (compiling source file 'Archer.cpp')
+  
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Monster.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+  (compiling source file 'Archer.cpp')
+  
+  Rogue.cpp
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Rogue.cpp(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Player.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+  (compiling source file 'Rogue.cpp')
+  
+C:\Users\kimji\source\repos\Text RPG\Text RPG\Monster.h(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+  (compiling source file 'Rogue.cpp')
+  
+  Generating Code...
+  Text RPG.vcxproj -> C:\Users\kimji\source\repos\Text RPG\x64\Debug\Text RPG.exe
